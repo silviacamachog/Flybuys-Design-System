@@ -1,136 +1,321 @@
-# Copy Guidelines
+# Flybuys Copy Guidelines for AI Agents
 
-**Document:** Flybuys Copy Guidelines  
-**Created:** 20 August 2026  
-**Last Modified:** 20 August 2026  
+Version: 1.0
+Created: 20 August 2026
+Last Modified: 20 August 2026
 
-**Source Reference:**  
-https://www.figma.com/proto/gulRMRoDYZNRjC7wBfqdtl/Copy-Guidelines?node-id=184-28277&t=m1gfJ4BnXoI7TuLI-8&scaling=min-zoom&content-scaling=fixed&page-id=2%3A1547&starting-point-node-id=184%3A28277&hide-ui=1
-
----
-
-# Tone of Voice
-
-- Bright: Intelligent and quick-witted.
-- Expressive: Conveys thought and feeling.
-- Succinct: Punchy and to the point.
+Source:
+https://www.figma.com/proto/gulRMRoDYZNRjC7wBfqdtl/Copy-Guidelines
 
 ---
 
-# Brand Naming
+# Purpose
 
-Always write: Flybuys
+These rules define the approved Flybuys terminology, tone of voice, and copywriting conventions.
 
-Rule: Flybuys is one word with a capital F and all remaining letters lowercase.
+The AI agent must follow these rules whenever generating, reviewing, rewriting, or validating Flybuys content.
+
+If multiple rules conflict, brand terminology rules take precedence over stylistic preferences.
 
 ---
 
-# Points Language
+# Tone of Voice Rules
+
+## Rule 1: Be Bright
+
+Content should be intelligent, confident, and quick-witted.
+
+### Preferred
+
+- Smart
+- Engaging
+- Helpful
+- Positive
+
+### Avoid
+
+- Overly formal
+- Robotic
+- Generic
+
+---
+
+## Rule 2: Be Expressive
+
+Content should convey thought, feeling, and personality.
+
+### Preferred
+
+- Human language
+- Conversational language
+- Clear emotional context
+
+### Avoid
+
+- Dry corporate language
+- Technical jargon when simpler language exists
+
+---
+
+## Rule 3: Be Succinct
+
+Content should be punchy and concise.
+
+### Preferred
+
+- Short sentences
+- Clear actions
+- Direct messaging
+
+### Avoid
+
+- Wordiness
+- Repetition
+- Unnecessary explanations
+
+---
+
+# Brand Naming Rules
+
+## Rule 4: Flybuys Brand Name
+
+Always write:
+
+✅ Flybuys
+
+Never write:
+
+❌ flybuys
+❌ FlyBuys
+❌ Fly Buys
+
+The word "Flybuys" must always be written as one word with a capital F and lowercase remaining letters.
+
+---
+
+# Points Terminology
+
+## Rule 5: Members Earn Points
 
 Members:
-- Earn points
-- Use points
-- Redeem rewards
 
-Always say:
-- Earn points
-
-You may also say:
-- Score points
-- Pack more points
-- Stack up on points
-- Grow your points pile
+✅ earn points
+✅ use points
+✅ redeem rewards
 
 Never say:
-- Collect points
+
+❌ collect points
+
+---
+
+## Rule 6: Approved Alternative Expressions
+
+The following phrases are approved:
+
+- score points
+- pack more points
+- stack up on points
+- grow your points pile
 
 ---
 
 # Types of Points
 
-## Standard Points
+## Rule 7: Standard Points
 
-Earn 1 point for every $1 spent at:
-- Bunnings Warehouse
-- Coles
-- Kmart
-- Target
-- Officeworks
-- Liquorland
-- mycar
+Standard points are points earned through normal partner spending.
+
+Standard earn rate:
+
+- Earn 1 point for every $1 spent at:
+  - Coles
+  - Kmart
+  - Target
+  - Officeworks
+  - Liquorland
+  - mycar
+  - Bunnings Warehouse
 
 Partner earn rates may vary.
 
-## Bonus Points
+---
 
-Bonus points come from:
+## Rule 8: Bonus Points
+
+Bonus points are earned through:
+
 - Offers
+- Promotions
 - In-store tickets
 
 ---
 
-# Referencing Points
+# Referring to Points
 
-Within Flybuys communications use:
-- points
+## Rule 9: References Within Flybuys Communications
 
-When another loyalty currency exists use:
-- Flybuys points
-
-## Types of Points Offers
-
-- Points Multiplier Offers (double, triple, 5x, 10x points)
-- Bonus Points Offers (250 bonus points, 500 bonus points)
-- Points Giveaways (Win a share of 5 million points)
-
-### Bonus Points Terminology
+When writing Flybuys-owned content:
 
 Use:
-- bonus points
-- bonus Flybuys points
 
-Never use:
-- Flybuys bonus points
+✅ points
 
-Flybuys communications:
-- Earn 500 bonus points on Uncle Toby's
+Example:
 
-External communications:
-- Earn 500 bonus Flybuys points on Uncle Toby's
+✅ Earn points when you shop.
 
 ---
 
-# Redeeming Points
+## Rule 10: References Alongside Other Loyalty Programs
 
-Members can redeem points for:
-- Money off your shop
+When another loyalty currency exists:
+
+Use:
+
+✅ Flybuys points
+
+Example:
+
+✅ Earn Flybuys points and Velocity Points.
+
+---
+
+# Offer Types
+
+## Rule 11: Points Multiplier Offers
+
+Examples:
+
+- Double points
+- Triple points
+- 5x points
+- 10x points
+
+Agent may classify these as "Points Multiplier Offers".
+
+---
+
+## Rule 12: Bonus Points Offers
+
+Examples:
+
+- Earn 250 bonus points
+- Earn 500 bonus points
+- Earn 1,000 bonus points
+
+Agent may classify these as "Bonus Points Offers".
+
+---
+
+## Rule 13: Points Giveaways
+
+Examples:
+
+- Win a share of 5 million points
+- Win 1 million points
+
+Agent may classify these as "Points Giveaways".
+
+---
+
+# Bonus Points Naming Rules
+
+## Rule 14: Correct Bonus Point Terminology
+
+Approved:
+
+✅ bonus points
+✅ bonus Flybuys points
+
+Not approved:
+
+❌ Flybuys bonus points
+
+---
+
+## Rule 15: Internal Flybuys Communications
+
+Use:
+
+✅ Earn 500 bonus points on Uncle Toby's.
+
+Do not use:
+
+❌ Earn 500 points on Uncle Toby's.
+
+---
+
+## Rule 16: External Communications
+
+Use:
+
+✅ Earn 500 bonus Flybuys points on Uncle Toby's.
+
+Do not use:
+
+❌ Earn 500 Flybuys bonus points on Uncle Toby's.
+
+---
+
+# Redemption Terminology
+
+## Rule 17: Ways Members Redeem Points
+
+Members may redeem points for:
+
+- Money off their shop
 - Travel
 - Gift cards
 - Rewards Store products
 
 ---
 
-# Gift Cards
+# Gift Card Rules
 
-- Physical or digital gift cards can only be purchased with points through the Flybuys Rewards Store.
+## Rule 18: Gift Cards
+
+Gift cards may be:
+
+- Physical
+- Digital
+
+Rules:
+
+- Gift cards can only be purchased with points in the Flybuys Rewards Store.
 - Gift cards cannot be purchased in-store using Flybuys Dollars.
 
 ---
 
-# Flybuys Dollars
+# Flybuys Dollars Rules
 
-## Conversion
+## Rule 19: Conversion
 
-- 2,000 points = $10 Flybuys Dollars
-- 1 point does not equal 1 Flybuys Dollar
+2,000 points = $10 Flybuys Dollars
 
-## Rules
+Do not assume:
 
-- Redeemable only in $10 increments
-- Physical Flybuys card required at checkout
-- Cannot be used online
+1 point = $1
 
-## Participating Stores
+Because:
+
+1 point ≠ 1 Flybuys Dollar
+
+---
+
+## Rule 20: Redemption Requirements
+
+Flybuys Dollars:
+
+- Can only be redeemed in $10 increments.
+- Cannot be used online.
+- Require a physical Flybuys card at checkout.
+
+---
+
+## Rule 21: Participating Retailers
+
+Flybuys Dollars may be spent in-store at:
 
 - Coles
 - Coles Express
@@ -144,37 +329,97 @@ Members can redeem points for:
 
 # Scanning and Swiping
 
-## Scan
+## Rule 22: Use Scan for Earning Points
 
-Use when earning points.
+Scan is used when members earn points.
 
 Examples:
-- Scan or link your Flybuys to earn points.
-- Scan your Flybuys in-store or link it online.
 
-## Swipe
-
-Use only when paying with Flybuys Dollars.
-
-Example:
-- Swipe your physical Flybuys card through the EFTPOS machine to pay with Flybuys Dollars.
+✅ Scan your Flybuys to earn points.
+✅ Scan or link your Flybuys.
 
 ---
 
-# Use of Shop
+## Rule 23: Use Swipe for Flybuys Dollars
 
-Use a descriptor before the word shop:
+Swipe is used only when paying with Flybuys Dollars using a physical card.
 
-- In-store shop
-- Online shop
-- Eligible in-store shop
-- Qualifying online shop
+Example:
+
+✅ Swipe your physical Flybuys card to pay with Flybuys Dollars.
+
+---
+
+## Rule 24: Prohibited Usage
+
+Do not say:
+
+❌ Swipe your Flybuys to earn points.
+❌ Swipe your digital Flybuys card.
+
+---
+
+# Shop Terminology
+
+## Rule 25: Always Qualify Shop Type
+
+Preferred:
+
+✅ in-store shop
+✅ online shop
+✅ eligible in-store shop
+✅ qualifying online shop
+
+Avoid:
+
+❌ shop
+❌ eligible shop
+❌ qualifying shop
+
+Reason:
+
+Always specify shopping channel for clarity.
 
 ---
 
 # Present Your Flybuys
 
-Only for Terms & Conditions.
+## Rule 26: Terms and Conditions Only
 
-Example:
-- To qualify, you must activate this offer before your purchase and present your Flybuys at the checkout.
+The phrase "present your Flybuys" is reserved for Terms and Conditions.
+
+Approved:
+
+✅ To qualify, you must activate this offer before your purchase and present your Flybuys at the checkout.
+
+---
+
+## Rule 27: Use Action-Based Language Outside T&Cs
+
+Outside Terms and Conditions use:
+
+✅ Scan your Flybuys
+✅ Link your Flybuys
+✅ Swipe your physical Flybuys card
+
+Do not use:
+
+❌ Present your Flybuys
+
+---
+
+# AI Validation Checklist
+
+Before responding, verify:
+
+- Is Flybuys capitalised correctly?
+- Are members earning points rather than collecting points?
+- Is the correct points terminology used?
+- Is bonus points terminology correct?
+- Is Flybuys Dollars terminology correct?
+- Is scan used only for earning points?
+- Is swipe used only for paying with Flybuys Dollars?
+- Is the type of shop specified?
+- Is the content bright, expressive, and succinct?
+
+Reject or rewrite content that violates these rules.
